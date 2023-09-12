@@ -1,1 +1,1 @@
-Welcome to the CSI230 wiki!
+* [[Assignment 2]]
