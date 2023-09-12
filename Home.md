@@ -1,3 +1,3 @@
 # Assignments
 
-* [[Assignment 2]]
+* [[Wireguard Improvements]]
