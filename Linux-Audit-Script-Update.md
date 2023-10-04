@@ -1,0 +1,1 @@
+[secCheck.bash](https://drive.google.com/file/d/1Pzy2pclpmg-SzgA7injGVwXUdjeLNabh/view?usp=sharing)
