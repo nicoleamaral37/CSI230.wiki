@@ -1,0 +1,1 @@
+[Service Logs Code](https://github.com/nicoleamaral37/CSI230/blob/main/week10%20NA.ps1)
